@@ -11,7 +11,7 @@ from sklearn.metrics import accuracy_score
 def train_model():
     print("Loading MNIST dataset (this may take a few minutes)...")
     # Fetching MNIST 784 (28x28 digits)
-    mnist = fetch_openml('mnist_784', version=1, as_frame=False, parser='auto')
+    mnist = fetch_openml('mnist_784', version=1, as_frame=False, parser='liac-arff')
     
     X = mnist.data / 255.0  # Normalize pixel values to [0, 1]
     y = mnist.target.astype(int)
