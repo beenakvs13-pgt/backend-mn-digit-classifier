@@ -1,0 +1,6 @@
+{
+  "name": "MNIST Digit Recognizer",
+  "description": "A machine learning web application to recognize hand-written digits using a scikit-learn model and FastAPI backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["machine_learning", "image_processing"]
+}
